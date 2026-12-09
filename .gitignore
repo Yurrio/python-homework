@@ -1,0 +1,16 @@
+# Данные и результаты запуска
+data/*.html
+global_earthquakes.html
+*.db
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# macOS
+.DS_Store
