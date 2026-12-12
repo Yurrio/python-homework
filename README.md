@@ -15,6 +15,7 @@
 - `09_tkinter` — графический интерфейс
 - `10_generating_data` — генерирование данных, matplotlib
 - `11_loading_data` — загрузка данных, plotly
+- `12_api` — работа с API, plotly
 
 Ноутбуки открываются в Jupyter или VS Code. Скрипты запускаются из терминала:
 
