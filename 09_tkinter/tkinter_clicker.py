@@ -29,10 +29,8 @@ window = tk.Tk()
 window.title("Конвертер температур")
 window.geometry("360x230")
 
-
 def convert():
-    text = entry_celsius.get()
-    celsius = float(text) 
+    celsius = float(entry_celsius.get())
     fahrenheit = celsius * 9 / 5 + 32 
     label_result.config(text = f"Фаренгейт: {fahrenheit}") 
 
